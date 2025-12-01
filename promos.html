@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GH Hotel - Products & Service Booking</title>
+    <link rel="stylesheet" href="promos.css">
+</head>
+<body>
+        <!-- HERO / HEADER  -->
+    <header class="hero">
+
+        <nav class="nav">
+            <div class="logo">GH Hotel</div>
+            <ul class="navlist">
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="promos.html">Promos</a></li>
+            </ul>
+        </nav>
+        <div class="reveal">
+        <h1>Special Offers & Packages</h1>
+        <p>Enhance your stay with our exclusive deals</p>
+        </div>
+    </header>
+
+    <!-- PRODUCTS SEC-->
+    <section id="promos">
+    <div class="reveal">
+            <h2>Our Special Offers</h2>
+
+            <div class="promo-section">
+                <img src="earlybird.jpg" alt="Early Bird Special">
+                <div class="promo-text">
+                    <h3>Early Bird Special</h3>
+                    <p class="promo-description">
+                        Save 20% when booking any room 30 days in advance. Plan ahead and enjoy significant savings.
+                    </p>
+                    <p class="promo-price">20% OFF + Complementary Breakfast</p>
+
+                    <button onclick="purchaseProduct('Early Bird Special', 'percent', 20)">Get Voucher</button>
+                </div>
+            </div>
+    </div>
+    <div class="reveal">
+            <div class="promo-section alt">
+                <img src="romantic.jpg" alt="Romantic Retreat">
+                <div class="promo-text">
+                    <h3>Romantic Retreat</h3>
+                    <p class="promo-description">
+                        Dinner for two + Spa Day for two + special room setup. Perfect for anniversaries.
+                    </p>
+                    <p class="promo-price">₱9,999</p>
+
+                    <button onclick="purchaseProduct('Romantic Retreat', 'fixed', 9999)">Get Voucher</button>
+                </div>
+            </div>
+    </div>
+    <div class="reveal">
+            <div class="promo-section">
+                <img src="birthday.jpg" alt="Birthday Promo">
+                <div class="promo-text">
+                    <h3>Birthday Month Promo</h3>
+                    <p class="promo-description">
+                        Enjoy 10% off your room booking plus complimentary dessert. Valid during your birthday month.
+                    </p>
+                    <p class="promo-price">10% OFF + Dessert</p>
+
+                    <button onclick="purchaseProduct('Birthday Month Promo', 'percent', 10)">Get Voucher</button>
+                </div>
+            </div>
+    </div>
+    <div class="reveal"> 
+            <div class="promo-section alt">
+                <img src="holiday.jpg" alt="Holiday Sale">
+                <div class="promo-text">
+                    <h3>Holiday Season Sale</h3>
+                    <p class="promo-description">
+                        Christmas, Valentine’s, and Summer limited promos with exclusive perks.
+                    </p>
+                    <p class="promo-price">Seasonal Rates</p>
+
+                    <button onclick="purchaseProduct('Holiday Season Sale', 'percent', 20)">Get Voucher</button>
+                </div>
+            </div>
+    </div>
+    </section>
+
+    <!-- Voucher Modal -->
+    <div id="voucherModal">
+        <div>
+            <h2>Your Voucher Code</h2>
+            <p>Thank you for purchasing our special offer! Here is your voucher code:</p>
+            <div id="voucherCode">XXXX-XXXX</div>
+            <p>Use this code during room booking to apply your discount.</p>
+            <button onclick="goToBooking()">Go to Booking</button>
+            <button onclick="closeVoucherModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- PRODUCTS SEC -->
+    <section id="prdsec" class="prdsec">
+        <div class="reveal">
+            <h2 class="prdtitle">Our Special Amenities</h2>
+            <div class="prdwrap">
+                <div class="prdcard">
+                    <img src="buffet.jpg" alt="Buffet Access">
+                    <h3>Buffet Access</h3>
+                    <p>Enjoy unlimited premium dishes.</p>
+                    <p class="prdprice">₱999</p>
+                    <a class="rcbtn" onclick="selectProduct('Buffet Access', 999)">Book Now</a>
+                </div>
+
+                <div class="prdcard">
+                    <img src="spa.jpg" alt="Spa Package">
+                    <h3>Spa Package</h3>
+                    <p>Relaxing massage & sauna.</p>
+                    <p class="prdprice">₱1,499</p>
+                    <a class="rcbtn" onclick="selectProduct('Spa Package', 1499)">Book Now</a>
+                </div>
+
+                <div class="prdcard">
+                    <img src="pool.jpg" alt="Pool Access">
+                    <h3>Pool Access</h3>
+                    <p>Access to infinity pool.</p>
+                    <p class="prdprice">₱499</p>
+                    <a class="rcbtn" onclick="selectProduct('Pool Access', 499)">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+<script src="promos.js"></script>
+</html>

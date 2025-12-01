@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Reservation System</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+
+<body>
+
+    <!-- HERO / HEADER  -->
+    <header class="hero">
+
+        <nav class="nav">
+            <div class="logo">GH Hotel</div>
+            <ul class="navlist">
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="promos.html">Promos</a></li>
+            </ul>
+        </nav>
+        
+
+        <div class="reveal">
+
+            <div class="herotxt">
+                <h1>Experience Luxury</h1>
+                <p>Where comfort meets elegance.</p>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ROOMS SECTION -->
+    <section id="rmsec" class="rmsec">
+        <div class="reveal">
+            <h2 class="sectitle">Our Rooms</h2>
+
+            <div class="rmwrap">
+
+                <div class="roomcard">
+                    <div class="rcinner">
+                        <div class="rcfront">
+                            <img src="standard.jpg" alt="Standard Room">
+                            <h3>Standard</h3>
+                        </div>
+                        <div class="rcback">
+                            <h3>Standard Room</h3>
+                            <br>
+                            <p>Cozy room for budget travelers.</p>
+                            <br>
+                            <p class="rcprice">₱6,999 / night</p>
+                            <button class="rcbtn" onclick="bookRm('Standard Room')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roomcard">
+                    <div class="rcinner">
+                        <div class="rcfront">
+                            <img src="deluxe.jpg" alt="Deluxe Room">
+                            <h3>Deluxe</h3>
+                        </div>
+                        <div class="rcback">
+                            <h3>Deluxe Room</h3>
+                            <br>
+                            <p>Spacious room with premium amenities.</p>
+                            <br>
+                            <p class="rcprice">₱9,999 / night</p>
+                            <button class="rcbtn" onclick="bookRm('Deluxe Room')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roomcard">
+                    <div class="rcinner">
+                        <div class="rcfront">
+                            <img src="presidential.jpg" alt="Presidential Suite">
+                            <h3>Presidential</h3>
+                        </div>
+                        <div class="rcback">
+                            <h3>Presidential Suite</h3>
+                            <br>
+                            <p>Top-tier luxury with full VIP experience.</p>
+                            <br>
+                            <p class="rcprice">₱14,999 / night</p>
+                            <button class="rcbtn" onclick="bookRm('Presidential Suite')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PRODUCTS SEC -->
+    <section id="prdsec" class="prdsec">
+        <div class="reveal">
+            <h2 class="prdtitle">Products & Offers</h2>
+
+            <div class="prdwrap">
+
+                <div class="prdcard">
+                    <img src="buffet.jpg" alt="Buffet Access">
+                    <h3>Buffet Access</h3>
+                    <p>Enjoy unlimited premium dishes.</p>
+                    <p class="prdprice">₱999</p>
+                    <a class="rcbtn" href="promos.html">Check Now</a>
+                </div>
+
+                <div class="prdcard">
+                    <img src="spa.jpg" alt="Spa Package">
+                    <h3>Spa Package</h3>
+                    <p>Relaxing massage & sauna.</p>
+                    <p class="prdprice">₱1,499</p>
+                    <a class="rcbtn" href="promos.html">Check Now</a>
+                </div>
+
+                <div class="prdcard">
+                    <img src="pool.jpg" alt="Pool Access">
+                    <h3>Pool Access</h3>
+                    <p>Access to infinity pool.</p>
+                    <p class="prdprice">₱499</p>
+                    <a class="rcbtn" href="promos.html">Check Now</a>
+                </div>
+
+                <div class="prdcard">
+                    <img src="special.jpg" alt="More Offers">
+                    <h3>Other Offers and Specials!</h3>
+                    <p>Click here to see more offers!</p>
+                    <p class="prdprice">₱499</p>
+                    <a class="rcbtn" href="promos.html">See More</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION  -->
+    <section id="cntsec" class="cntsec">
+        <div class="reveal">
+            <h2 class="sectitle">Contact Us</h2>
+
+            <div class="contact-box">
+
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+
+                    <div class="info-item">
+                        <img src="contact.jpg" class="icon">
+                        <p>0912 345 6789</p>
+                    </div>
+
+                    <div class="info-item">
+                        <img src="email.jpg" class="icon">
+                        <p>contact@ghhotel.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <img src="pin.jpg" class="icon">
+                        <p>Mabini St., Manila, Philippines</p>
+                    </div>
+
+                    <h4 class="follow">Follow Us</h4>
+                    <div class="socials">
+                        <a href="#"><img src="fb.jpg" class="sicon"></a>
+                        <a href="#"><img src="insta.jpg" class="sicon"></a>
+                        <a href="#"><img src="tiktok.jpg" class="sicon"></a>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <img src="img/staticmap.png" alt="Hotel Map">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <script src="homepage.js"></script>
+</body>
+
+</html>

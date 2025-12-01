@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GH Hotel — Booking</title>
+    <link rel="stylesheet" href="booking.css" />
+</head>
+
+<body>
+
+    <header class="hero">
+        <nav class="nav">
+            <div class="logo">GH Hotel</div>
+            <ul class="navlist">
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="promos.html">Promos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="booksec" class="booksec reveal">
+        <h2 class="sectitle">Room Booking</h2>
+
+        <div class="book-container">
+            <form id="bookingForm" class="booking-form" novalidate>
+
+                <label for="roomSelect">Room Type</label>
+                <select id="roomSelect" required>
+                    <option value="" disabled selected>Select Room</option>
+                    <option value="Standard Room" data-price="6999">Standard — ₱6,999 / night</option>s
+                    <option value="Deluxe Room" data-price="9999">Deluxe — ₱9,999 / night</option>
+                    <option value="Presidential Suite" data-price="14999">Presidential — ₱14,999 / night</option>
+                </select>
+
+                <label for="fullname">Full Name</label>
+                <input id="fullname" type="text" required />
+
+                <label for="phone">Phone Number</label>
+                <input id="phone" type="tel" required />
+
+                <label for="email">Email Address</label>
+                <input id="email" type="email" required />
+				
+                <label for="voucherInput">Voucher Code (if applicable)</label>
+                <input id="voucherInput" type="text" aria-required="false" readonly />
+                
+                <label for="addons">Special Add-ons</label>
+                <div id="addons">
+                    <label><input type="checkbox" class="addon" data-price="999" value="Buffet"> Buffet (₱999)</label>
+                    <label><input type="checkbox" class="addon" data-price="1499" value="Spa Package"> Spa Package (₱1499)</label><br>
+                    <label><input type="checkbox" class="addon" data-price="299" value="Pool Access"> Pool Access (₱499)</label><br>
+                </div>
+
+                <div class="row">
+                    <div class="col">
+                        <label for="checkin">Check-in Date</label>
+                        <input id="checkin" type="date" required />
+                    </div>
+                    <div class="col">
+                        <label for="checkout">Check-out Date</label>
+                        <input id="checkout" type="date" required />
+                    </div>
+                </div>
+
+                <label for="guests">Number of Guests</label>
+                <input id="guests" type="number" min="1" value="1" required />
+
+                <label for="nights">Nights</label>
+                <input id="nights" type="number" min="1" value="1" required />
+
+                <label for="total">Total Price</label>
+                <input id="total" type="text" readonly placeholder="₱0" />
+
+                <button type="submit" class="bookbtn">Confirm Booking</button>
+            </form>
+
+            <div id="resultBox" class="result-box" hidden></div>
+        </div>
+    </section>
+
+    <script src="booking.js"></script>
+</body>
+
+</html>
